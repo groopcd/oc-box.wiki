@@ -1,16 +1,16 @@
 ### oc-box Docs
-- **[Product Home](https://groopcd.github.io/oc-box/)**
-- **[Documentation Hub](https://groopcd.github.io/oc-box/docs/)**
-- [Live Web Studio Tour](https://groopcd.github.io/oc-box/docs/web-studio/)
-- [Textual TUI Guide](https://groopcd.github.io/oc-box/docs/tui/)
-- [Installation](https://groopcd.github.io/oc-box/docs/installation/)
-- [Getting Started](https://groopcd.github.io/oc-box/docs/getting-started/)
-- [2.0 & 2.1 Release Guide](https://groopcd.github.io/oc-box/docs/releases/20-21/)
-- [CLI Reference](https://groopcd.github.io/oc-box/docs/cli/)
-- [Workspaces & History](https://groopcd.github.io/oc-box/docs/guides/workspaces/)
-- [Clients & OpenCode TUI](https://groopcd.github.io/oc-box/docs/guides/clients/)
-- [Credentials & Vault](https://groopcd.github.io/oc-box/docs/guides/credentials/)
-- [Host Files & Add-ons](https://groopcd.github.io/oc-box/docs/guides/host-files/)
-- [Backups & Restore](https://groopcd.github.io/oc-box/docs/guides/backups/)
-- [Security](https://groopcd.github.io/oc-box/docs/security/)
-- [Legacy 1.x](https://groopcd.github.io/oc-box/docs/legacy/)
+- **[Product Home](https://oc-box.org/)**
+- **[Documentation Hub](https://oc-box.org/docs/)**
+- [Live Web Studio Tour](https://oc-box.org/docs/web-studio/)
+- [Textual TUI Guide](https://oc-box.org/docs/tui/)
+- [Installation](https://oc-box.org/docs/installation/)
+- [Getting Started](https://oc-box.org/docs/getting-started/)
+- [2.0 & 2.1 Release Guide](https://oc-box.org/docs/releases/20-21/)
+- [CLI Reference](https://oc-box.org/docs/cli/)
+- [Workspaces & History](https://oc-box.org/docs/guides/workspaces/)
+- [Clients & OpenCode TUI](https://oc-box.org/docs/guides/clients/)
+- [Credentials & Vault](https://oc-box.org/docs/guides/credentials/)
+- [Host Files & Add-ons](https://oc-box.org/docs/guides/host-files/)
+- [Backups & Restore](https://oc-box.org/docs/guides/backups/)
+- [Security](https://oc-box.org/docs/security/)
+- [Legacy 1.x](https://oc-box.org/docs/legacy/)
